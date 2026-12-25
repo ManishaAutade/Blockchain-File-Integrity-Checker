@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blockchain File Integrity Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Blockchain File Integrity Checker</h1>
+
+    <p>Check whether your file is original or modified.</p>
+
+    <input type="file" id="fileInput">
+
+    <button onclick="generateHash()">
+        Generate SHA-256 Hash
+    </button>
+
+    <h3>File Hash:</h3>
+
+    <p id="hash">No hash generated</p>
+
+    <button onclick="registerFile()">
+        Register Original File
+    </button>
+
+    <button onclick="verifyFile()">
+        Verify File
+    </button>
+
+    <h3 id="result"></h3>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
